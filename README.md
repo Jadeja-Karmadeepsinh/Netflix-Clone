@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <h1 align="center">MERN Netflix Clone 🎬</h1>
 
 ![Demo App](/frontend/public/screenshot-for-readme.png)
@@ -69,3 +70,6 @@ npm run start
 -   06:48:53 - Oops! I almost forgot this... bye
 
 ### I'll see you in the next one! 🚀
+=======
+# Netflix-Clone
+>>>>>>> 4d7467dad00f506c6205110cf98e0b69d8ca5c4f
